@@ -1,0 +1,6 @@
+run = "mvn -q exec:java"
+language = "java"
+
+[nix]
+channel = "stable-23.11"
+

@@ -1,0 +1,157 @@
+{
+  "players": {
+    "833032318435983382": {
+      "id": "833032318435983382",
+      "name": "Golem",
+      "classe": "tank",
+      "level": 1,
+      "xp": 75,
+      "maxHp": 140,
+      "hp": 68,
+      "attack": 8,
+      "defense": 12,
+      "shieldPercent": 5,
+      "tempShieldPercent": 0,
+      "tempAttackBonus": 0,
+      "tempDefenseBonus": 0,
+      "specialsUsed": 0,
+      "gold": 0,
+      "seasonPoints": 0,
+      "pvpWins": 0,
+      "pvpLosses": 0,
+      "bestDonjon": "Aucun",
+      "famille": "aucune",
+      "famillePoints": 0,
+      "inventory": [
+        "Potion de soin|RARE|1.35"
+      ]
+    },
+    "823233244987392001": {
+      "id": "823233244987392001",
+      "name": "Shadow",
+      "classe": "healer",
+      "level": 1,
+      "xp": 75,
+      "maxHp": 110,
+      "hp": 38,
+      "attack": 7,
+      "defense": 8,
+      "shieldPercent": 0,
+      "tempShieldPercent": 0,
+      "tempAttackBonus": 0,
+      "tempDefenseBonus": 0,
+      "specialsUsed": 0,
+      "gold": 0,
+      "seasonPoints": 0,
+      "pvpWins": 0,
+      "pvpLosses": 0,
+      "bestDonjon": "Aucun",
+      "famille": "aucune",
+      "famillePoints": 0,
+      "inventory": [
+        "Bombe arcanique|COMMUN|1.00"
+      ]
+    },
+    "1203648388139188266": {
+      "id": "1203648388139188266",
+      "name": "Kujane",
+      "classe": "assassin",
+      "level": 1,
+      "xp": 75,
+      "maxHp": 90,
+      "hp": 18,
+      "attack": 15,
+      "defense": 5,
+      "shieldPercent": 0,
+      "tempShieldPercent": 0,
+      "tempAttackBonus": 0,
+      "tempDefenseBonus": 0,
+      "specialsUsed": 0,
+      "gold": 0,
+      "seasonPoints": 0,
+      "pvpWins": 0,
+      "pvpLosses": 0,
+      "bestDonjon": "Aucun",
+      "famille": "aucune",
+      "famillePoints": 0,
+      "inventory": [
+        "Potion de bouclier|COMMUN|1.00"
+      ]
+    }
+  },
+  "gold": {
+    "833032318435983382": 160,
+    "823233244987392001": 40,
+    "1203648388139188266": 40
+  },
+  "seasonPoints": {
+    "833032318435983382": 13,
+    "823233244987392001": 5,
+    "1203648388139188266": 5
+  },
+  "pvpElo": {
+    "823233244987392001": 988,
+    "1203648388139188266": 1000,
+    "833032318435983382": 1012
+  },
+  "lastDailyClaim": {},
+  "familyPoints": {
+    "storm": 0,
+    "shadow": 0,
+    "frost": 0,
+    "flame": 0
+  },
+  "shopDate": "2026-02-17",
+  "shop": [
+    {
+      "id": 1,
+      "name": "Elixir de survie",
+      "rarity": "COMMUN",
+      "description": "Te sauve d’une mort (1 fois) pendant ce combat.",
+      "price": 120
+    },
+    {
+      "id": 2,
+      "name": "Potion de soin +",
+      "rarity": "COMMUN",
+      "description": "Restaure des PV (utilisable en combat, ne consomme pas ton action).",
+      "price": 120
+    },
+    {
+      "id": 3,
+      "name": "Elixir de survie",
+      "rarity": "ULTRA_RARE",
+      "description": "Te sauve d’une mort (1 fois) pendant ce combat.",
+      "price": 550
+    },
+    {
+      "id": 4,
+      "name": "Elixir de survie",
+      "rarity": "RARE",
+      "description": "Te sauve d’une mort (1 fois) pendant ce combat.",
+      "price": 300
+    },
+    {
+      "id": 5,
+      "name": "Potion de soin",
+      "rarity": "COMMUN",
+      "description": "Restaure des PV (utilisable en combat, ne consomme pas ton action).",
+      "price": 120
+    },
+    {
+      "id": 6,
+      "name": "Bombe arcanique",
+      "rarity": "ULTRA_RARE",
+      "description": "Inflige des dégâts bonus au boss (combat uniquement).",
+      "price": 550
+    }
+  ],
+  "worldBossDate": "2026-02-17",
+  "worldBossAlive": true,
+  "worldBossName": "World Boss (Tier 2)",
+  "worldBossHp": 2800,
+  "worldBossMaxHp": 2800,
+  "worldBossTier": 2,
+  "worldBossDamage": {},
+  "seasonWeek": 8
+}
